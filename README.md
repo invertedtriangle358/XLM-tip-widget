@@ -5,7 +5,7 @@ A lightweight, zero-dependency Stellar Lumens (XLM) tipping and payment button t
 
 ## Features
 
-- **Zero Dependencies:** Does not rely on jQuery or external QR code generation libraries, making it highly secure, fast.
+- **No private key input required:** Only the wallet's public key is handled.
 - **Responsive & Mobile Friendly:** - **Mobile:** Tapping the button automatically opens installed Stellar wallet apps (e.g., LOBSTR) via the SEP-0007 standard.
   - **Desktop:** Clicking the button instantly generates and displays a payment QR code on the spot.
 - **Dynamic Amount:** Users can input any custom amount of XLM they wish to send.
@@ -25,7 +25,7 @@ Webページにコピペするだけで設置できる、外部ライブラリ�
 
 ## 特徴
 
-- **外部依存なし:** jQueryや外部のQRコード生成ライブラリを読み込まないため、動作が軽量です。
+- **秘密鍵入力不要：** 扱うのはウォレットの公開鍵のみ。
 - **レスポンシブ対応:** - **スマートフォン:** ボタンをタップすると、LOBSTRなどのStellarウォレットアプリが自動で起動します（SEP-0007準拠）。
   - **PC:** ボタンをクリックすると、その場に送金用のQRコードが生成・表示されます。
 - **金額指定可能:** ユーザーが任意の金額（XLM）を入力して送金できます。
