@@ -1,6 +1,6 @@
 # XLM Tip widget
 
-A lightweight Stellar Lumens (XLM) tipping and payment button that can be embedded by pasting a single HTML snippet. It generates payment requests and QR codes locally in the browser.
+A lightweight Stellar Lumens (XLM) tipping and payment button that can be embedded by pasting a single HTML snippet. It generates payment requests locally in the browser.
 
 ## How to use
 
@@ -10,9 +10,11 @@ A lightweight Stellar Lumens (XLM) tipping and payment button that can be embedd
 
 Visitors can enter 0.0000001 to 100000 XLM with up to seven decimal places. Use a period as the decimal separator. **Open Stellar wallet** hands off the request to a compatible SEP-0007 wallet. **Show payment QR code** displays the same request for scanning. Visitors review and sign the payment in their wallet.
 
+QR display loads qrcode-generator 2.0.4 from jsDelivr with a Subresource Integrity check. The **Open Stellar wallet** button is available if the QR library fails to load.
+
 ## XLMチップウィジェット
 
-HTML断片を1つ貼り付けるだけで、WebページにStellar Lumens（XLM）のチップ用ボタンを設置できます。QR生成コードも同梱され、送金リクエストはブラウザ内で作成されます。
+HTML断片を1つ貼り付けるだけで、WebページにStellar Lumens（XLM）のチップ用ボタンを設置できます。送金リクエストはブラウザ内で作成されます。
 
 ## 使い方
 
@@ -22,4 +24,6 @@ HTML断片を1つ貼り付けるだけで、WebページにStellar Lumens（XLM�
 
 送金額は `0.0000001`〜`100000` XLMで、小数点にはピリオドを使います。**Open Stellar wallet** でSEP-0007対応ウォレットを開くか、**Show payment QR code** で読み取り用のQRコードを表示できます。送金内容の確認と署名はウォレットで行います。
 
-[MIT License](LICENSE) · [Bundled QR encoder by Project Nayuki (MIT)](https://github.com/nayuki/QR-Code-generator/tree/v1.8.0/typescript-javascript)
+QR表示にはjsDelivrから取得する固定バージョンのライブラリを使用し、ファイルの完全性を検証します。読み込めない場合も **Open Stellar wallet** を使用できます。
+
+[MIT License](LICENSE) · [qrcode-generator 2.0.4 (MIT)](https://github.com/kazuhikoarase/qrcode-generator/tree/js2.0.4/js)
