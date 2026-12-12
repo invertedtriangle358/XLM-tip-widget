@@ -1,42 +1,25 @@
-
 # XLM Tip widget
 
-A lightweight, zero-dependency Stellar Lumens (XLM) tipping and payment button that can be easily embedded into any web page by just copying and pasting the code.
+A lightweight Stellar Lumens (XLM) tipping and payment button that can be embedded by pasting a single HTML snippet. It generates payment requests and QR codes locally in the browser.
 
-## Features
+## How to use
 
-- **No private key input required:** Only the wallet's public key is handled.
-- **Responsive & Mobile Friendly:** - **Mobile:** Tapping the button automatically opens installed Stellar wallet apps (e.g., LOBSTR) via the SEP-0007 standard.
-  - **Desktop:** Clicking the button instantly generates and displays a payment QR code on the spot.
-- **Dynamic Amount:** Users can input any custom amount of XLM they wish to send.
+1. Copy all of [`XLMtipwidget.html`](XLMtipwidget.html) into the body of your page.
+2. In `data-destination`, replace `YOUR_STELLAR_ADDRESS_HERE` with your public Stellar receiving address starting with `G`. The widget uses only the public address.
+3. Set the optional `data-memo` to a text memo of up to 28 UTF-8 bytes, or leave it empty to omit it. The memo is recorded on-chain if the payment is submitted.
 
-## How to Use
+Visitors can enter 0.0000001 to 100000 XLM with up to seven decimal places. Use a period as the decimal separator. **Open Stellar wallet** hands off the request to a compatible SEP-0007 wallet. **Show payment QR code** displays the same request for scanning. Visitors review and sign the payment in their wallet.
 
-1. Copy the entire code from the `XLMtipwidget.html` file in this repository.
-2. Replace the placeholder address in the code with your own Stellar receiving address (the public key starting with `G`):
+## XLMチップウィジェット
 
-```
-const destination = "YOUR_STELLAR_ADDRESS_HERE";
-```
-
-# XLMチップウィジェット (ステラルーメン送金ボタン)
-
-Webページにコピペするだけで設置できる、外部ライブラリ不要の軽量なStellar Lumens（XLM）送金ボタンです。
-
-## 特徴
-
-- **秘密鍵入力不要：** 扱うのはウォレットの公開鍵のみ。
-- **レスポンシブ対応:** - **スマートフォン:** ボタンをタップすると、LOBSTRなどのStellarウォレットアプリが自動で起動します（SEP-0007準拠）。
-  - **PC:** ボタンをクリックすると、その場に送金用のQRコードが生成・表示されます。
-- **金額指定可能:** ユーザーが任意の金額（XLM）を入力して送金できます。
+HTML断片を1つ貼り付けるだけで、WebページにStellar Lumens（XLM）のチップ用ボタンを設置できます。QR生成コードも同梱され、送金リクエストはブラウザ内で作成されます。
 
 ## 使い方
 
-1. 本リポジトリの `XLMtipwidget.html` 内のコードをすべてコピーします。
-2. コード内の以下の部分をご自身のStellar受取アドレス（`G`から始まる公開鍵）に書き換えます。
+1. [`XLMtipwidget.html`](XLMtipwidget.html) の内容をすべてWebページの本文に貼り付けます。
+2. `data-destination` の `YOUR_STELLAR_ADDRESS_HERE` を、ご自身の `G` で始まるStellar公開アドレスに変更します。
+3. テキストメモを付ける場合は、`data-memo` にUTF-8で28バイト以内の値を指定します。空にすると省略できます。送金が実行されると、メモはブロックチェーン上に記録されます。
 
-```
-const destination = "YOUR_STELLAR_ADDRESS_HERE";
-```
+送金額は `0.0000001`〜`100000` XLMで、小数点にはピリオドを使います。**Open Stellar wallet** でSEP-0007対応ウォレットを開くか、**Show payment QR code** で読み取り用のQRコードを表示できます。送金内容の確認と署名はウォレットで行います。
 
-[MIT License](LICENSE)
+[MIT License](LICENSE) · [Bundled QR encoder by Project Nayuki (MIT)](https://github.com/nayuki/QR-Code-generator/tree/v1.8.0/typescript-javascript)
