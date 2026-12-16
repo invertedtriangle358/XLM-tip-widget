@@ -6,7 +6,7 @@ A lightweight Stellar Lumens (XLM) tipping and payment button that can be embedd
 
 1. Copy all of [`XLMtipwidget.html`](XLMtipwidget.html) into the body of your page.
 2. In `data-destination`, replace `YOUR_STELLAR_ADDRESS_HERE` with your public Stellar receiving address starting with `G`. The widget uses only the public address.
-3. Set the optional `data-memo` to a text memo of up to 28 UTF-8 bytes, or leave it empty to omit it. The memo is recorded on-chain if the payment is submitted.
+3. Set the optional `data-memo` to a text memo of up to 28 UTF-8 bytes, or leave it empty to omit it. The widget sends `MEMO_TEXT`. If your exchange requires `MEMO_ID`, use a different Stellar receiving address for this widget. The memo is recorded on-chain if the payment is submitted.
 
 Visitors can enter 0.0000001 to 100000 XLM with up to seven decimal places. Use a period as the decimal separator. **Open Stellar wallet** hands off the request to a compatible SEP-0007 wallet. **Show payment QR code** displays the same request for scanning. Visitors review and sign the payment in their wallet.
 
@@ -20,7 +20,7 @@ HTML断片を1つ貼り付けるだけで、WebページにStellar Lumens（XLM�
 
 1. [`XLMtipwidget.html`](XLMtipwidget.html) の内容をすべてWebページの本文に貼り付けます。
 2. `data-destination` の `YOUR_STELLAR_ADDRESS_HERE` を、ご自身の `G` で始まるStellar公開アドレスに変更します。
-3. テキストメモを付ける場合は、`data-memo` にUTF-8で28バイト以内の値を指定します。空にすると省略できます。送金が実行されると、メモはブロックチェーン上に記録されます。
+3. テキストメモを付ける場合は、`data-memo` にUTF-8で28バイト以内の値を指定します。空にすると省略できます。このウィジェットは `MEMO_TEXT` を送信します。取引所が `MEMO_ID` を指定している場合は、このウィジェットに別のStellar受取アドレスを設定してください。送金が実行されると、メモはブロックチェーン上に記録されます。
 
 送金額は `0.0000001`〜`100000` XLMで、小数点にはピリオドを使います。**Open Stellar wallet** でSEP-0007対応ウォレットを開くか、**Show payment QR code** で読み取り用のQRコードを表示できます。送金内容の確認と署名はウォレットで行います。
 
