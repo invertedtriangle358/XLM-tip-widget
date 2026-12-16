@@ -41,6 +41,7 @@
     const message = box.querySelector(".xlm-msg");
 
     amountInput.addEventListener("input", clearPayment);
+    amountInput.form?.addEventListener("reset", clearPayment);
     wallet.addEventListener("click", () => preparePayment(true));
     qrButton.addEventListener("click", () => preparePayment(false));
 
