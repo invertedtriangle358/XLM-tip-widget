@@ -6,6 +6,11 @@
 .xlm-box { font: 14px sans-serif; max-width: 300px; margin: 20px auto; text-align: center; }
 .xlm-box input, .xlm-box button { box-sizing: border-box; width: 100%; padding: 10px; margin: 6px 0; border-radius: 6px; }
 .xlm-box input { border: 1px solid #888; }
+.xlm-box .xlm-amount-wrap { position: relative; display: block; }
+.xlm-box .xlm-amount { padding-right: 90px; background: #fff; color: #111; }
+.xlm-box .xlm-ticker { position: absolute; right: 12px; top: 50%; transform: translateY(-50%); display: flex; align-items: center; gap: 6px; color: #111; font-weight: 600; pointer-events: none; }
+.xlm-box .xlm-ticker img { display: block; width: 24px; height: 24px; flex: none; }
+.xlm-box .xlm-brand-notice { font-size: 12px; line-height: 1.4; margin: 12px 0 0; }
 .xlm-box button { border: 1px solid #111; background: #111; color: #fff; cursor: pointer; }
 .xlm-box .xlm-btn { background: #fff; color: #111; }
 .xlm-box .xlm-summary { overflow-wrap: anywhere; }
@@ -16,14 +21,23 @@
 
 <div class="xlm-box" data-destination="YOUR_STELLAR_ADDRESS_HERE" data-memo="Tip">
   <label>
-    Amount in XLM (use a decimal point)
-    <input class="xlm-amount" inputmode="decimal" value="1">
+    Stellar Lumens (XLM) · use a decimal point
+    <span class="xlm-amount-wrap">
+      <input class="xlm-amount" inputmode="decimal" value="1">
+      <span class="xlm-ticker" aria-hidden="true">
+        <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAMAAABg3Am1AAAAyVBMVEUAAAD///////////////////////////////////////////////////////////////8AAAD8/Pz+/v4EBATt7e0SEhL6+vrBwcFBQUGIiIgGBgb09PRGRkYODg4tLS3R0dG8vLyBgYEmJiYfHx/29va1tbWQkJB7e3t0dHRhYWE7OzsLCwvv7+/p6enh4eHZ2dm5ubmysrKampp8fHxubm41NTXc3NyXl5eLi4tMTEwUFBT4+Pjl5eXT09PLy8urq6unp6dVVVUFYhIOAAAAEHRSTlMAgO8gYN8Qz7+QUK+fj7CgbXF/NAAAAlJJREFUSMedlel62jAQRcHYxixp70gKhtjsSxrCmoSkbbq//0NVthVLqg2hnF8J37maGWxGlQK+e9XyHABecOXWKu/gVwNY1GXmlO6gSPtoROrlVEv1Wh1H8UqKuA5O4DQL7eAdqgX/vxJNnIFrzOucE3D05B4MOEf48vD5cbyVf9sPsXQAhsWUFL0dmDqEhXqMmqWPViSIBrPZgCTDbVZzItKm/DTQ1n6IJUXUH7H0n/GQlutEv5En6G+qZvr3goYxV61zxJwluuQL8hIuNF8FTbK2VUTpE3CWl6jrARbJSeyoLgnMjhgo6oGV6Qwb9blvdMRuBCH8R39K9et7kT/uBnIG4o7Z+iee6SRWymlUgtz/TnTNynXRGamjPhivxW8apDpTzWR6L3mOs3w0r4KcAw1T/VYkp2t9FlGXQ+EYgT/UR1HvdBHRWFtGYCkDUhf0ZOkMK1oYAQcKvqTXgXTumK0Dgn4aAU/pbE6SEh1rog2QD91CxiNFRIeiDv6LBHKCtwcXS+cQ2rpiKvo60Hh7NeaFZhRsRLRjxibwVSAu1RFCRENoapX83WBc64b/HNE8tPZAVenrvtYNX9AitHeT72Q/NopSnSEGVzXxsoroltsdqRIxUWcsFf7jWS4BJHzbT+UhD9wo2Za6KhFTogN83yHJ6zRZM4KmMSsUyEqEUld9dIeUIfpbsNJ9bF8lHHwnV+V+A1uHd/kyrrjnBJoXXCiXX1mS5ulL0S25dr3jfl3Pe05bjtmOXeRjqe5roxhx67YeKP1kphF4ycleq+EW7b/P+YFS2TGJfwAAAABJRU5ErkJggg==" alt="" width="24" height="24"> XLM
+      </span>
+    </span>
   </label>
   <button class="xlm-wallet" type="button">Open Stellar wallet</button>
   <button class="xlm-btn" type="button">Show payment QR code</button>
   <p class="xlm-summary" role="status" hidden></p>
   <canvas class="xlm-qr" role="img" aria-label="Stellar payment QR code" hidden></canvas>
   <div class="xlm-msg" role="alert"></div>
+  <p class="xlm-brand-notice">
+    “Stellar” is a trademark of the Stellar Development Foundation. All rights reserved.<br>
+    This is independent software, not affiliated with, sponsored or endorsed by the Stellar Development Foundation.
+  </p>
 
   <script>
   (() => {

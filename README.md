@@ -26,4 +26,10 @@ HTML断片を1つ貼り付けるだけで、WebページにStellar Lumens（XLM�
 
 QR表示にはjsDelivrから取得する固定バージョンのライブラリを使用し、ファイルの完全性を検証します。読み込めない場合も **Open Stellar wallet** を使用できます。
 
+## Brand assets / ブランド素材
+
+The XLM symbol is the original [token icon from Stellar Laboratory](https://github.com/stellar/laboratory/blob/84a69c0d92ea847cbf9326ef0082dbf0a7f22c4e/public/images/token-icon-xlm.png), embedded in the HTML. Its use is subject to the [Stellar Brand Policy](https://stellar.org/brand-policy). The MIT license applies to the widget code. Keep the trademark and independent software notices displayed with the widget.
+
+XLMのシンボルは [Stellar Laboratoryの公式トークンアイコン](https://github.com/stellar/laboratory/blob/84a69c0d92ea847cbf9326ef0082dbf0a7f22c4e/public/images/token-icon-xlm.png) をHTMLに埋め込んでいます。素材の利用には [Stellar Brand Policy](https://stellar.org/brand-policy) が適用され、ウィジェットのコードにはMITライセンスが適用されます。商標および独立したソフトウェアである旨の表記は、ウィジェットと一緒に表示してください。
+
 [MIT License](LICENSE) · [qrcode-generator 2.0.4 (MIT)](https://github.com/kazuhikoarase/qrcode-generator/tree/js2.0.4/js)
